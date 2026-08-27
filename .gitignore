@@ -1,0 +1,46 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+  # Virtual environment
+  .venv/
+
+  # Python cache
+  __pycache__/
+  *.py[cod]
+  .pytest_cache/
+  .mypy_cache/
+  .ruff_cache/
+
+  # Experiment outputs
+  outputs/*
+  !outputs/.gitkeep
+
+  # Local datasets and model files
+  data/
+  datasets/
+  checkpoints/
+  *.safetensors
+  *.pt
+  *.pth
+
+  # Logs and videos
+  *.log
+  *.mp4
+  *.webm
+
+  # W&B
+  wandb/
+  .wandb/
+
+  # IDE and OS
+  .vscode/
+  .idea/
+  .DS_Store
