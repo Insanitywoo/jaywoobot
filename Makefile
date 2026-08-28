@@ -14,3 +14,9 @@ inspect-dataset:
 
 read-sample:
 	uv run python scripts/read_sample.py
+
+
+.PHONY: test-dataloader
+
+test-dataloader:
+	uv run python scripts/test_dataloader.py
