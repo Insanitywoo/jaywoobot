@@ -1,45 +1,45 @@
-# Python-generated files
+# Python cache and tooling
 __pycache__/
-*.py[oc]
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build and packaging
 build/
 dist/
 wheels/
-*.egg-info
+*.whl
 
 # Virtual environments
-.venv
+.venv/
+venv/
+env/
 
-  # Virtual environment
-  .venv/
+# Experiment outputs
+outputs/*
+!outputs/.gitkeep
 
-  # Python cache
-  __pycache__/
-  *.py[cod]
-  .pytest_cache/
-  .mypy_cache/
+# Local datasets, checkpoints, and model files
+data/
+datasets/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
 
-  # Experiment outputs
-  outputs/*
-  !outputs/.gitkeep
+# Logs, videos, and generated media
+*.log
+*.mp4
+*.webm
 
-  # Local datasets and model files
-  data/
-  datasets/
-  checkpoints/
-  *.safetensors
-  *.pt
-  *.pth
+# Weights & Biases
+wandb/
+.wandb/
 
-  # Logs and videos
-  *.log
-  *.mp4
-  *.webm
-
-  # W&B
-  wandb/
-  .wandb/
-
-  # IDE and OS
-  .vscode/
-  .idea/
-  .DS_Store
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
